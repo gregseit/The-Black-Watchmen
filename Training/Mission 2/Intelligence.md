@@ -1,6 +1,6 @@
 Basic Overview of Code Breaking  
 Archive Call Number BTM4A17  
-http://archive.blackwatchmen.com  
+https://archive.blackwatchmen.com  
   
 http://www.asciitohex.com  
   
